@@ -1,0 +1,13 @@
+# NetBeans local settings and generated output
+/nbproject/private/
+/build/
+/dist/
+
+# Local assistant settings
+/.claude/
+
+# Java and editor artifacts
+*.class
+*.log
+.DS_Store
+Thumbs.db
